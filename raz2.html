@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>USD ⇄ INR Two-Way Converter</h2>
+
+    <label>USD:</label>
+    <input type="number" id="usd" placeholder="Enter USD" oninput="convertToINR()" />
+
+    <br><br>
+
+    <label>INR:</label>
+    <input type="number" id="inr" placeholder="Enter INR" oninput="convertToUSD()" />
+
+    <script>
+        // Example exchange rate
+        const rate = 84; // 1 USD = 84 INR
+
+        function convertToINR() {
+            let usd = document.getElementById("usd").value;
+            if (usd !== "") {
+                document.getElementById("inr").value = (usd * rate).toFixed(2);
+            } else {
+                document.getElementById("inr").value = "";
+            }
+        }
+
+        function convertToUSD() {
+            let inr = document.getElementById("inr").value;
+            if (inr !== "") {
+                document.getElementById("usd").value = (inr / rate).toFixed(2);
+            } else {
+                document.getElementById("usd").value = "";
+            }
+        }
+    </script>
+</body>
+
+</html>

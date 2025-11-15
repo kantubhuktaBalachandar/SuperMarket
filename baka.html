@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Student Marks and Grade</title>
+    <script>
+        function calculate() {
+            // Get subject marks
+            let math = parseFloat(document.getElementById("math").value);
+            let sci = parseFloat(document.getElementById("sci").value);
+            let soc = parseFloat(document.getElementById("soc").value);
+
+            // Calculate total and average
+            let total = math + sci + soc;
+            let avg = total / 3;
+
+            // Determine grade
+            let grade = "";
+            if (avg >= 90)
+                grade = "A+";
+            else if (avg >= 80)
+                grade = "A";
+            else if (avg >= 70)
+                grade = "B";
+            else if (avg >= 60)
+                grade = "C";
+            else if (avg >= 50)
+                grade = "D";
+            else
+                grade = "Fail";
+
+            // Display results
+            document.getElementById("total").value = total;
+            document.getElementById("avg").value = avg.toFixed(2);
+            document.getElementById("grade").value = grade;
+        }
+    </script>
+</head>
+
+<body>
+
+
+    <label>Math:</label>
+    <input type="number" id="math" placeholder="Enter Math marks">
+    <br>
+
+    <label>Science:</label>
+    <input type="number" id="sci" placeholder="Enter Science marks">
+    <br>
+
+    <label>Social:</label>
+    <input type="number" id="soc" placeholder="Enter Social marks">
+    <br><br>
+
+    <label>Total:</label>
+    <input type="number" id="total">
+    <br>
+
+    <label>Average:</label>
+    <input type="number" id="avg">
+    <br>
+
+    <label>Grade:</label>
+    <input type="text" id="grade">
+    <br><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+</body>
+
+</html>

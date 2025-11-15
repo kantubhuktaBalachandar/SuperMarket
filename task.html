@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Dollar to INR Converter</title>
+    <script>
+        function convertToINR() {
+
+            let dollar = document.getElementById("usd").value;
+
+            let rate = 84.25;
+
+            let inr = dollar * rate;
+
+
+            document.getElementById("Inr").value = inr.toFixed(2);
+        }
+    </script>
+</head>
+
+<body>
+    <h2> $ Dollar to ₹ INR Converter</h2>
+    <label>USD</label>
+    <input type="number" id="usd" placeholder="Enter USD amount">
+    <br>
+    <label>INR</label>
+    <input type="number" id="Inr" />
+    <br><br>
+    <button onclick="convertToINR()">Convert</button>
+
+    <h3 id="result"></h3>
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Double Click Event Example</h2>
+
+    <button ondblclick="handleDoubleClick()">Double Click Me</button>
+
+    <p id="dblclickmsg"></p>
+
+    <script>
+        function handleDoubleClick() {
+            document.getElementById("dblclickmsg").innerHTML =
+                "You double-clicked the button!";
+        }
+    </script>
+</body>
+
+</html>

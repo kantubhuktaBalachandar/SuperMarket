@@ -1,0 +1,38 @@
+<html>
+
+<body>
+    <script>
+
+
+        function validateForm() {
+            let isValid = true;
+
+            const name = document.getElementById("productName").value;
+            const price = document.getElementById("productPrice").value;
+
+            // Clear previous errors
+            document.getElementById("nameError").innerText = "";
+            document.getElementById("priceError").innerText = "";
+
+            // Validate product name
+            if (name === "") {
+                document.getElementById("nameError").innerText = "Product Name is required!";
+                isValid = false;
+            }
+
+            // Validate product price
+            if (price === "") {
+                document.getElementById("priceError").innerText = "Product Price is required!";
+                isValid = false;
+            }
+
+            // Final return
+            return isValid;
+        }
+
+
+
+    </script>
+</body>
+
+</html>

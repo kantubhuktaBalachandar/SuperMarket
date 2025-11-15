@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>Sport Selection Program</h2>
+
+    <label>Enter your Name:</label>
+    <input type="text" id="username" placeholder="Enter your name">
+
+    <br><br>
+
+    <label>Select a Sport:</label>
+    <select id="sport" onchange="showMessage()">
+        <option value="">--Select--</option>
+        <option value="Cricket">Cricket</option>
+        <option value="Football">Football</option>
+        <option value="Tennis">Tennis</option>
+        <option value="Badminton">Badminton</option>
+        <option value="Hockey">Hockey</option>
+    </select>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function showMessage() {
+            let name = document.getElementById("username").value;
+            let sport = document.getElementById("sport").value;
+            let player = "";
+
+            if (sport === "Cricket") player = "MS Dhoni";
+            else if (sport === "Football") player = "Lionel Messi";
+            else if (sport === "Tennis") player = "Roger Federer";
+            else if (sport === "Badminton") player = "P. V. Sindhu";
+            else if (sport === "Hockey") player = "Dhanraj Pillay";
+
+            if (name && sport) {
+                document.getElementById("result").innerHTML =
+                    `Hi ${name}! You selected ${sport}. Famous player: ${player}.`;
+            } else {
+                document.getElementById("result").innerHTML =
+                    "Please enter your name and select a sport.";
+            }
+        }
+    </script>
+</body>
+
+</html>
